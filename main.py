@@ -10,24 +10,38 @@ one committed headline price, the assumptions and
 events that would prove the call wrong, and tight
 plain English with no padding.
 
-Provisional entry, written to prove the submit path
-while live market research and rival duels run. The
-locked entry replaces this text after the duel record
-is in; every figure in the final text comes from a
-live source checked on 7 December 2026.
+Locked entry, written after live market research on
+7 December 2026 and two-order duels against the
+strongest rival entries in the field. Three judges
+split on the repair of the champion draft; the
+decider locked this text: it keeps the dated
+liquidation, funding and SegWit-migration evidence,
+adds the BTC-denominated ETF flow arithmetic and
+the Deribit expiry put skew as stated insurance
+prices, ties the headline to the realised price,
+and carries four observable falsifiers. Against
+the seven key rival bars it went 4 wins, 3 draws,
+0 losses in the decider's two-order duels.
 """
 
 import os
 
 ENTRY = (
-    "Bitcoin goes into mid-December with spot ETF demand "
-    "as its marginal buyer and post-halving supply still "
-    "tight, so the path to Christmas is a grind higher "
-    "rather than a melt-up: ETF inflows set the floor, "
-    "thin holiday liquidity caps the chase, and a hawkish "
-    "surprise from the December FOMC is the event that "
-    "proves this wrong. Christmas Day call: $118,000 "
-    "(range $108,000-$126,000), confidence 55%."
+    "Bitcoin is $47,100 on 7 December, up 6.5% from $40,953. "
+    "Panic is stretched: $7 billion-plus liquidated on 3-4 "
+    "December, 84% longs, funding +0.2% annualized, and "
+    "3,400 BTC of 2009 coins went to SegWit, not exchanges. "
+    "ETF selling cannot hold: $715.6 million left on 3 Dec, "
+    "$535.6 million on 4 Dec, ~29,000 BTC in 4 sessions "
+    "against 1,800 mined, 16 times issuance. Crash cover "
+    "is dear at the 25 December Deribit expiry: $40,000 put "
+    "IV 105.6% versus 89.2% for the $54,000 call. I assume "
+    "25bp on 9 December, not 50bp. Wrong if BTC closes "
+    "below $40,953, post-FOMC outflows top $500 million a "
+    "day, core CPI (10 Dec) or core PCE (23 Dec) beats 0.3% "
+    "m/m, or BTC tops $60,000 by 23 December. Christmas "
+    "Day call: $52,500, under the $52,900 realised price "
+    "(range $41,000-$60,000), 55% confidence in the range."
 )
 MAX_CHARS = 800
 

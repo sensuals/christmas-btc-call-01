@@ -37,22 +37,21 @@ the strongest expiry-anchored rival level.
 import os
 
 ENTRY = (
-    "Bitcoin: $47,170 at 12:33 UTC, 7 Dec, off $40,833 low. "
-    "Funding -6.7% annualized: shorts pay longs. 3,400 BTC "
-    "of 2009 coins moved to SegWit, not exchanges. ETFs shed "
-    "$6.2B in Nov, $1.38B in 4 Dec sessions ($715.6m 3 Dec, "
-    "$535.7m 4 Dec), ~29,000 BTC vs 1,800 mined, 16x "
-    "issuance; exchange balances 2.78M BTC, +2.6% in 30d. "
-    "9 Dec FOMC: 95.6%-priced 25bp to 4.00-4.25%, dot "
-    "plot; CPI 10 Dec, core PCE 23 Dec (3.3% y/y). 25 Dec "
-    "expiry: log-strike downside IV 98% vs 87% upside; "
-    "$40,000 put wall, $55,000 call wall caps relief into "
-    "settlement. Wrong if FOMC hikes 50bp, hawkish dots, "
-    "CPI/core PCE beats 0.3% m/m, outflows top $500m/day, "
-    "or close below $40,833 ($38,000), or close above "
-    "$55,000 ($62,000). Christmas Day call: $51,500, below "
-    "$52,900 realised price (range $43,000-$55,000), 55% "
-    "confidence."
+    "Bitcoin $47,500, 19:32 UTC 7 Dec, off $40,833 low; "
+    "$48,767 rejected at 38.2% retracement $48,007. Squeeze "
+    "spent: funding -1.7% ann. (midday -6.7%), $310M/24h "
+    "liquidated, 57% shorts. ETFs -$535.7M 4 Dec (25x "
+    "$21.4M/day issuance), -$1.8B/week; part basis unwind, "
+    "part selling. 9 Dec FOMC 25bp 95% priced; 2027 dots, 10 "
+    "Dec CPI core +0.2% exp., 23 Dec PCE decide. 25 Dec ATM IV "
+    "80.4%, sigma 17.4% ($39,900-$56,500), put skew +22.4, "
+    "puts $50,000/calls $60,000, gamma flip $52,269. Math: 40% "
+    "relief $52,000 (61.8% $52,439 meets realised $52,860), "
+    "40% bear $41,000, 20% squeeze $60,000; EV $49,200, at 50% "
+    "retracement $50,223/put wall. Wrong under $43,000 (5 Dec "
+    "close) on $500M+ outflow day, or over $56,500 on two "
+    "$300M+ inflow days. Christmas Day call: $50,000, range "
+    "$43,000-$56,500, 55% confidence."
 )
 MAX_CHARS = 800
 
